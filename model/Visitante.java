@@ -17,6 +17,28 @@ public class Visitante {
         this.horarioEntrada = horarioEntrada;
         this.horarioSaida = horarioSaida;
     }
+    // getter e setters //
+      public String getNome (){
+        return this.nome;
+    }
+    public void setNome (String nome){
+        this.nome = nome;
+    }
+   
+    public String getDocumento (){
+        return this.documento;
+    }
+
+     public void setDocumento (String documento){
+        this.documento = documento;
+    }
+   
+     public String getHorarioEntrada (){
+        return this.horarioEntrada;
+    }
+    public void setHorarioEntrada (String documento){
+        this.documento = documento;    
+    }
 
 }
     
