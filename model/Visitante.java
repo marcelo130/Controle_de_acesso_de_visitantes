@@ -39,6 +39,12 @@ public class Visitante {
     public void setHorarioEntrada (String documento){
         this.documento = documento;    
     }
+      public String getHorarioSaida (){
+        return this.horarioSaida;
+    }
+    public void setHorarioSaida (String horarioSaida){
+        this.horarioSaida = horarioSaida;
+    }
 
 }
     
